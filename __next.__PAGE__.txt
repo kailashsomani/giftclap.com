@@ -1,0 +1,23 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3ftzpnryo-tt_.js"
+4:I[47257,["$3"],"ClientPageRoot"]
+5:"/_next/static/chunks/08xkubcni1up2.js"
+6:I[31713,["$3","$5"],"default"]
+9:I[97367,["$3"],"OutletBoundary"]
+a:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$3"],"$e"]
+10:"MetadataBoundary"
+11:I[97367,["$3"],"$10"]
+12:I[27201,["$3"],"IconMark"]
+d:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$L4",null,{"Component":"$6","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@7","$@8"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/08xkubcni1up2.js","async":true}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":"$@c","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Giftclap — Premium Corporate Gifting Solutions | Bulk Orders"}],["$","meta","1",{"name":"description","content":"Giftclap delivers 5000+ curated corporate gifts in bulk — joining kits, festive hampers, promotional merch, trophies, tech & eco gifts — customized with your brand. MOQ from 5 units. India-wide delivery."}],["$","meta","2",{"name":"keywords","content":"corporate gifting India,bulk corporate gifts,employee joining kits,festive gift hampers,promotional merchandise,custom branded gifts,Giftclap"}],["$","meta","3",{"property":"og:title","content":"Giftclap — Premium Corporate Gifting Solutions"}],["$","meta","4",{"property":"og:description","content":"5000+ curated corporate gifts, customized with your brand. Bulk orders welcome."}],["$","meta","5",{"property":"og:image","content":"http://localhost:3000/logo.png"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Giftclap — Premium Corporate Gifting Solutions"}],["$","meta","9",{"name":"twitter:description","content":"5000+ curated corporate gifts, customized with your brand. Bulk orders welcome."}],["$","meta","10",{"name":"twitter:image","content":"http://localhost:3000/logo.png"}],["$","link","11",{"rel":"shortcut icon","href":"/favicon.png"}],["$","link","12",{"rel":"icon","href":"/favicon.png"}],["$","link","13",{"rel":"apple-touch-icon","href":"/favicon.png"}],["$","$L12","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$d"}},"u":"$@14","b":"ndIi5oMt5t2M8HdcTwcdA"}
+7:{}
+8:"$1:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+b:null
+14:true
+d:300
+d:C
+13:"$undefined"
+c:"$undefined"
